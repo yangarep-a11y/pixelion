@@ -20,6 +20,13 @@
   //    "https://formspree.io/f/xxxxxxxx") : le message est alors envoyé directement.
   var CONTACT_ENDPOINT = "";
 
+  // Supabase : les messages sont enregistrés dans une table de votre projet.
+  // Remplacez SUPABASE_URL par l'URL de votre projet (Supabase > Project Settings > API),
+  // ex. "https://abcdefghijk.supabase.co". Tant qu'elle est vide, Supabase n'est pas utilisé.
+  var SUPABASE_URL = "https://chajhsywjorvoveizium.supabase.co";
+  var SUPABASE_PUBLISHABLE_KEY = "sb_publishable_IowtS7tWNwfnctpManTlQQ_4vbS3K79";
+  var SUPABASE_TABLE = "contact_requests";
+
   var PROJECTS = {
     botanica: {
       title: "Botanica",
@@ -308,14 +315,36 @@
       }
       var data = result.data;
 
-      // Mode 1 : envoi direct vers un service de formulaire
-      if (CONTACT_ENDPOINT) {
+      // Mode 1 : enregistrement dans Supabase, ou envoi vers un service de formulaire
+      if (SUPABASE_URL || CONTACT_ENDPOINT) {
         setSending(true);
-        fetch(CONTACT_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(data),
-        })
+        var request;
+        if (SUPABASE_URL) {
+          // Le champ anti-spam "website" n'est pas envoyé à la base.
+          var row = {
+            name: data.name,
+            email: data.email,
+            project_type: data.project_type,
+            budget: data.budget || null,
+            message: data.message,
+          };
+          request = fetch(SUPABASE_URL.replace(/\/+$/, "") + "/rest/v1/" + SUPABASE_TABLE, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              apikey: SUPABASE_PUBLISHABLE_KEY,
+              Prefer: "return=minimal",
+            },
+            body: JSON.stringify(row),
+          });
+        } else {
+          request = fetch(CONTACT_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(data),
+          });
+        }
+        request
           .then(function (response) {
             if (!response.ok) throw new Error("HTTP " + response.status);
             setSending(false);
