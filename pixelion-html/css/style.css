@@ -372,6 +372,26 @@
   margin-top: 18px;
   max-width: 520px;
 }
+.hero-author {
+  margin-top: 4px;
+  margin-bottom: -8px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.author-prefix {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  letter-spacing: 1px;
+}
+
+.author-name {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.4;
+}
 .hero-copy {
   max-width: 430px;
   color: var(--muted-foreground);
