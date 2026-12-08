@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — pixélion</title>
+<meta name="description" content="Présentez votre projet de site web ou de design graphique et échangeons sur vos besoins.">
+<meta property="og:title" content="Contact — pixélion">
+<meta property="og:description" content="Présentez votre projet de site web ou de design graphique et échangeons sur vos besoins.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a href="#main" class="sr-only">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="pixélion, accueil">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>pixélion<span class="brand-dot">.</span></span>
+    </a>
+    <nav aria-label="Navigation principale" class="desktop-nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="a-propos.html" class="nav-link">À propos</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="outils.html" class="nav-link">Outils</a>
+        <a href="methode.html" class="nav-link">Méthode</a>
+        <a href="contact.html" class="nav-link active" aria-current="page">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-portfolio btn-default header-cta">Parlons de votre projet <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    <button type="button" class="btn btn-ghost btn-icon mobile-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span data-icon="open"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span><span data-icon="close" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+    </button>
+  </div>
+  <nav aria-label="Navigation mobile" class="mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="outils.html">Outils</a>
+      <a href="methode.html">Méthode</a>
+      <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="section">
+    <div class="container contact-layout">
+      <div>
+        <img class="contact-visual" src="images/hero-computer-creation.jpg" alt="Des idées de sites et de visuels prennent forme autour d’un ordinateur" width="1472" height="1104" loading="lazy">
+        <div class="eyebrow">Faisons connaissance</div>
+        <h2>Votre prochaine idée<br>commence ici<span class="text-highlight">.</span></h2>
+        <p class="section-subtitle">Un site à créer, une identité à imaginer, une présence à réinventer ? Racontez-moi votre projet.</p>
+        <div class="contact-channels">
+          <a href="https://wa.me/2250142003160" target="_blank" rel="noopener noreferrer" class="btn btn-portfolio btn-default"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> WhatsApp</a>
+          <button type="button" class="btn btn-quiet btn-default" id="copy-email" data-email="yangarep@gmail.com" title="Copier l’adresse e-mail" aria-label="E-mail : copier l’adresse yangarep@gmail.com">
+            <span class="copy-icon" data-state="idle"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span class="copy-icon" data-state="done" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="copy-label">E-mail</span>
+          </button>
+          <span class="sr-only" role="status" aria-live="polite" id="copy-status"></span>
+        </div>
+        <p class="form-notice mt-6">Vos informations sont utilisées uniquement pour échanger sur votre demande de projet.</p>
+      </div>
+      <div class="form-success" id="form-success" role="status" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <h3>Votre projet est entre de bonnes mains.</h3>
+        <p class="section-subtitle" id="form-success-text">Merci ! Votre demande a bien été enregistrée.</p>
+        <button type="button" class="btn btn-quiet btn-default mt-6" id="form-reset">Envoyer un autre message</button>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Votre nom *</label>
+            <input class="input" id="name" name="name" placeholder="Comment vous appelez-vous ?" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="email">Votre e-mail *</label>
+            <input class="input" id="email" name="email" type="email" placeholder="vous@exemple.com" autocomplete="email" required maxlength="255">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="project_type">Type de projet *</label>
+            <select id="project_type" name="project_type" required>
+              <option value="" disabled selected>Sélectionnez votre projet</option>
+              <option value="web">Création de site web</option>
+              <option value="graphic">Design graphique</option>
+              <option value="both">Web &amp; design graphique</option>
+              <option value="other">Autre projet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">Budget envisagé <span class="text-muted-foreground">(facultatif)</span></label>
+            <input class="input" id="budget" name="budget" placeholder="Votre enveloppe, si vous la connaissez" maxlength="100">
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Parlez-moi de votre projet *</label>
+          <textarea class="textarea" id="message" name="message" placeholder="Votre idée, vos objectifs, vos envies…" required minlength="10" maxlength="5000"></textarea>
+        </div>
+        <div hidden aria-hidden="true">
+          <input name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <p role="alert" class="form-error" id="form-error" hidden></p>
+        <button type="submit" class="btn btn-portfolio btn-default btn-h12" id="form-submit">
+          <span class="btn-inner" id="form-submit-idle">Envoyer ma demande <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+          <span class="btn-inner" id="form-submit-busy" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-loader animate-spin" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg> Envoi en cours…</span>
+        </button>
+        <p class="form-notice">* Champs obligatoires. Aucun engagement avant notre échange.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="index.html" class="brand footer-brand"><span class="brand-mark" aria-hidden="true">✳</span>pixélion<span class="brand-dot">.</span></a>
+    <p>Création web &amp; design graphique. Avec intention.</p>
+    <a class="text-link footer-mail" href="mailto:yangarep@gmail.com">yangarep@gmail.com<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    <p>© 2026 pixélion</p>
+  </div>
+</footer>
+<button type="button" class="btn btn-quiet btn-icon back-top" id="back-top" title="Revenir en haut" aria-label="Revenir en haut" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>
